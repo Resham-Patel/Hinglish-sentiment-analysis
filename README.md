@@ -59,7 +59,7 @@ The notebook is written for **Google Colab** (GPU runtime recommended for MuRIL)
 pip install -r requirements.txt
 ```
 
-1. Open `v2_cleaned.ipynb` in Colab and switch to a GPU runtime.
+1. Open `final.ipynb` in Colab and switch to a GPU runtime.
 2. Zip your project folder (`hinglish-sentiment-analysis/` containing `prepare_data.py` and the raw data) and upload it when the first cell asks.
 3. Run all cells from top to bottom.
 
