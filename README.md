@@ -56,11 +56,11 @@ Dev and test sets are not modified. A few conflicting-label groups remain there 
 The notebook is written for **Google Colab** (GPU runtime recommended for MuRIL).
 
 ```bash
-pip install requirements.txt
+pip install -r requirements.txt
 ```
 
 1. Open `v2_cleaned.ipynb` in Colab and switch to a GPU runtime.
 2. Zip your project folder (`hinglish-sentiment-analysis/` containing `prepare_data.py` and the raw data) and upload it when the first cell asks.
 3. Run all cells from top to bottom.
 
-The notebook saves the fine-tuned model to `models/muril_final`. To classify new text:
+The notebook saves the fine-tuned model to `models/muril_final`.
